@@ -1,20 +1,20 @@
-# Breakout/Arkanoid Game 🎮
+# Breakout/Arkanoid Game 
 
 A classic Breakout-style arcade game built for an Object-Oriented Programming course. Control a paddle, bounce a ball, and destroy colorful blocks to score points!
 
 ![Game Screenshot](screenshots/game_example.png)
 
 
-## 📁 Project Structure
+##  Project Structure
 
 This project is divided into 4 assignments, each building on the previous:
 
 - **ass1** - Boolean expression evaluator (separate logic project)
 - **ass2** - Basic animations (bouncing balls, physics)
 - **ass3** - First playable game (blocks, paddle, collision)
-- **ass4** - **Final complete game** ⭐ (scoring, events, advanced features)
+- **ass4** - **Final complete game**  (scoring, events, advanced features)
 
-## 🎮 What's This?
+##  What's This?
 
 A **Breakout/Arkanoid** game where you:
 - Control a paddle (yellow bar) with arrow keys
@@ -22,7 +22,7 @@ A **Breakout/Arkanoid** game where you:
 - Score points for each block destroyed
 - Try not to let the ball fall!
 
-## 🧠 OOP Concepts Used
+##  OOP Concepts Used
 
 This project demonstrates key Object-Oriented Programming principles:
 
@@ -46,7 +46,7 @@ Hit/          → Event system (listeners for scoring, removal)
 Sprites/      → Visual elements (Ball, ScoreIndicator)
 ```
 
-## 🚀 How to Run
+##  How to Run
 
 ### Quick Start (Windows)
 
@@ -96,7 +96,7 @@ javac -cp "../biuoop-1.4.jar:bin" -d bin src/*.java ...
 java -cp "bin:../biuoop-1.4.jar" Ass4Game
 ```
 
-## 📝 Requirements
+##  Requirements
 
 - Java JDK 8 or higher
 - `biuoop-1.4.jar` (included in project)
