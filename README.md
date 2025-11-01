@@ -2,7 +2,7 @@
 
 A classic Breakout-style arcade game built for an Object-Oriented Programming course. Control a paddle, bounce a ball, and destroy colorful blocks to score points!
 
-![Game Screenshot](screenshots/game-example.png)
+![Game Screenshot](screenshots/game_example.png)
 
 
 ## 📁 Project Structure
